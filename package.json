@@ -1,0 +1,46 @@
+{
+  "name": "backend-ledger",
+  "version": "1.0.0",
+  "description": "A production-grade Bank Transaction System API built with Node.js, Express.js, and MongoDB. Features double-entry ledger accounting, JWT authentication, idempotent transactions, and email notifications.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mongodb",
+    "mongoose",
+    "banking",
+    "transaction",
+    "ledger",
+    "api",
+    "jwt",
+    "authentication",
+    "double-entry",
+    "rest-api"
+  ],
+  "author": "Ankara Messi Reddy",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kadapalanikith/secure-banking-transaction-engine"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.2.3",
+    "nodemailer": "^8.0.1",
+    "nodemon": "^3.1.14"
+  }
+}
