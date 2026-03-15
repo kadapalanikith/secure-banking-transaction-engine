@@ -40,4 +40,12 @@ app.get("/api/health", (req, res) => {
   res.status(200).json({ status: "ok", timestamp: new Date().toISOString() });
 });
 
+// ──────────────────────────────────────────────
+// Test Endpoint
+// ──────────────────────────────────────────────
+
+app.get("/", (req, res) => {
+  res.send("Server is up and running!");
+});
+
 module.exports = app;
